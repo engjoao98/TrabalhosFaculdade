@@ -1,0 +1,72 @@
+body {
+    background-color: antiquewhite;
+}
+
+h1, h2 {
+    color: brown;
+    text-align: center;
+}
+
+p {
+    font-size: larger;
+    text-align: justify;
+}
+
+li {
+    padding: 2ch;
+}
+
+.img1 {
+    width: 800px;
+    border-radius: 20px;
+}
+
+table, th, td {
+    border: 2px solid;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+}
+
+a {
+    color: black;
+}
+
+a:hover {
+    color: rgb(14, 233, 25);
+}
+
+#botao{
+    padding: 20px;
+    
+}
+ 
+#mensagem{
+    text-align: center;
+}
+
+#box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#box2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#box3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#boxlink{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
